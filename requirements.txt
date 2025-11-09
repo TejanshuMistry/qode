@@ -1,0 +1,13 @@
+
+undetected-chromedriver==3.5.5
+selenium==4.24.0
+beautifulsoup4==4.12.3
+pandas==2.2.2
+pyarrow==17.0.0
+scikit-learn==1.5.2
+nltk==3.9.1
+tqdm==4.66.5
+python-dotenv==1.0.1
+emoji==2.12.1
+matplotlib==3.9.2
+regex==2024.11.6
